@@ -80,6 +80,7 @@
      ];
    };
 
+  programs.enable.thunar = true;
   programs.fish.enable = true;
   programs.firefox.enable = true;
   programs.sway.enable = true;
@@ -98,27 +99,6 @@
    environment.systemPackages = with pkgs; [
      vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
      wget
-     yazi
-     autotiling-rs
-     fastfetch
-     fuzzel
-     wlogout
-     waybar
-     thunar
-     mako
-     slurp
-     wl-clipboard
-     grim
-     sway-contrib.grimshot
-     wf-recorder
-     swappy
-     fzf
-     mpv
-     neovim
-     libnotify
-     yt-dlp
-     ffmpeg
-     kdePackages.kdenlive
    ];
    
    fonts = {
